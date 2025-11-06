@@ -1,0 +1,5 @@
+{
+  "name": "CassiBRun 2025",
+  "description": "A website for the CassiBRun 2025 running event, celebrating Cassiane Barbosa's birthday. Includes event details, location map, and an interactive playlist suggestion feature powered by Gemini.",
+  "requestFramePermissions": []
+}
